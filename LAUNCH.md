@@ -32,7 +32,7 @@ Try to find two concepts that surprise you, and tell me which ones.
 
 #ProductManagement #DataAnalytics #CustomerExperience #ProductStrategy #DataVisualisation
 
-**First comment:** Explore it here: [your link]. To start with the AI question, open [your link]/#artificial-intelligence--customer-retention
+**First comment:** Explore it here: https://the-connected.vercel.app. To start with the AI question, open https://the-connected.vercel.app/#artificial-intelligence--customer-retention
 
 ## Cover image
 

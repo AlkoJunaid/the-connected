@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), Inter, system-ui, sans-serif;
+  --color-void: #080d18;
+  --color-ink: #f8fafc;
+  --color-soft: #b6c3d8;
+  --color-dim: #8b9bb5;
+  --color-cyan: #22d3ee;
+  --color-line: rgb(148 190 230 / 0.14);
+  --color-surface: rgb(10 17 31 / 0.9);
+}
+
+@layer base {
+  html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  body { background: var(--color-void); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+  ::selection { background: rgb(34 211 238 / 0.3); }
+}
+
+@utility scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(148 190 230 / 0.22) transparent;
+  overscroll-behavior: contain;
+}
+
+/* The label halo keeps interface text readable over a busy part of the graph. */
+@utility on-canvas { text-shadow: 0 0 6px var(--color-void), 0 0 14px var(--color-void); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
